@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta name="description" content="Hotel Comfort – учебный сайт отеля с подбором номеров по датам, описанием услуг и формой заявки.">
+        <title>Hotel Comfort — Главная</title>
+        <link href="assets/css/style.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container header-row">
+                <a class="logo" href="index.html">
+                    Hotel Comfort
+                </a>
+                <nav aria-label="Основная навигация" class="nav">
+                    <ul class="nav-list">
+                        <li>
+                            <a aria-current="page" class="active" href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="rooms.html">
+                                Номера
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.html">
+                                Услуги
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contacts.html">
+                                Контакты
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button class="btn" data-open-booking="" type="button">
+                    Забронировать
+                </button>
+            </div>
+        </header>
+        <main id="main-content">
+            <section class="hero">
+                <div class="container hero-content">
+                    <h1>
+                        Комфортный отдых в центре города
+                    </h1>
+                    <p>
+                        Уютные номера, вкусные завтраки и внимательный сервис для вашего идеального пребывания.
+                    </p>
+                    <form action="rooms.html" class="search-form">
+                        <label class="field">
+                            <span>
+                                Заезд
+                            </span>
+                            <input name="checkin" required="" type="date">
+                        </label>
+                        <label class="field">
+                            <span>
+                                Выезд
+                            </span>
+                            <input name="checkout" required="" type="date">
+                        </label>
+                        <label class="field">
+                            <span>
+                                Гости
+                            </span>
+                            <select name="guests">
+                                <option value="1">
+                                    1 гость
+                                </option>
+                                <option value="2">
+                                    2 гостя
+                                </option>
+                                <option value="3">
+                                    3 гостя
+                                </option>
+                                <option value="4">
+                                    4 гостя
+                                </option>
+                            </select>
+                        </label>
+                        <button class="btn" type="submit">
+                            Найти номер
+                        </button>
+                    </form>
+                </div>
+            </section>
+            <section class="section">
+                <div class="container">
+                    <h2 class="section-title">
+                        Почему выбирают нас
+                    </h2>
+                    <div class="grid grid-4">
+                        <div class="card feature">
+                            <div class="feature-icon">
+                                Wi‑Fi
+                            </div>
+                            <h3>
+                                Бесплатный Wi‑Fi
+                            </h3>
+                            <p>
+                                Быстрый интернет во всех номерах и общественных зонах.
+                            </p>
+                        </div>
+                        <div class="card feature">
+                            <div class="feature-icon">
+                                P
+                            </div>
+                            <h3>
+                                Парковка
+                            </h3>
+                            <p>
+                                Удобная охраняемая парковка для гостей отеля.
+                            </p>
+                        </div>
+                        <div class="card feature">
+                            <div class="feature-icon">
+                                Еда
+                            </div>
+                            <h3>
+                                Завтрак
+                            </h3>
+                            <p>
+                                Свежий завтрак каждый день входит в стоимость проживания.
+                            </p>
+                        </div>
+                        <div class="card feature">
+                            <div class="feature-icon">
+                                Центр
+                            </div>
+                            <h3>
+                                Удобное расположение
+                            </h3>
+                            <p>
+                                До основных достопримечательностей можно дойти за несколько минут.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section section-light">
+                <div class="container">
+                    <h2 class="section-title">
+                        Популярные номера
+                    </h2>
+                    <div class="grid grid-3">
+                        <article class="card room-card">
+                            <img alt="Номер Стандарт" height="600" loading="lazy" src="assets/images/standard.webp" width="900">
+                            <div class="card-body">
+                                <h3>
+                                    Стандарт
+                                </h3>
+                                <p>
+                                    Уютный номер для одного или двух гостей, 18 м².
+                                </p>
+                                <p class="price">
+                                    3 500 ₽ / ночь
+                                </p>
+                                <button class="btn" data-open-booking="" data-room="Стандарт" type="button">
+                                    Забронировать
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card room-card">
+                            <img alt="Номер Люкс" height="600" loading="lazy" src="assets/images/suite.webp" width="900">
+                            <div class="card-body">
+                                <h3>
+                                    Люкс
+                                </h3>
+                                <p>
+                                    Просторный номер с зоной отдыха и панорамным видом, 35 м².
+                                </p>
+                                <p class="price">
+                                    7 000 ₽ / ночь
+                                </p>
+                                <button class="btn" data-open-booking="" data-room="Люкс" type="button">
+                                    Забронировать
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card room-card">
+                            <img alt="Семейный номер" height="600" loading="lazy" src="assets/images/family.webp" width="900">
+                            <div class="card-body">
+                                <h3>
+                                    Семейный
+                                </h3>
+                                <p>
+                                    Комфортный номер для семьи, до 4 гостей, 28 м².
+                                </p>
+                                <p class="price">
+                                    5 200 ₽ / ночь
+                                </p>
+                                <button class="btn" data-open-booking="" data-room="Семейный" type="button">
+                                    Забронировать
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="center-block">
+                        <a class="btn btn-outline" href="rooms.html">
+                            Смотреть все номера
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <p class="container form-status" hidden="" id="booking-status" role="status">
+            </p>
+        </main>
+        <footer class="footer">
+            <div class="container footer-row">
+                <p>
+                    © 2026 Hotel Comfort. Все права защищены.
+                </p>
+                <p>
+                    г. Москва, ул. Центральная, 10 | +7 (999) 123-45-67
+                </p>
+            </div>
+        </footer>
+        <dialog aria-labelledby="booking-title" class="booking-dialog" id="booking-dialog">
+            <button aria-label="Закрыть" class="modal-close" data-close-booking="" type="button">
+                ×
+            </button>
+            <h2 id="booking-title">
+                Бронирование номера
+            </h2>
+            <p class="modal-text">
+                Выберите даты проживания и тип номера.
+            </p>
+            <form class="modal-form" id="booking-form">
+                <label class="field">
+                    <span>
+                        Имя
+                    </span>
+                    <input autocomplete="name" name="name" required="" type="text">
+                </label>
+                <label class="field">
+                    <span>
+                        Телефон
+                    </span>
+                    <input autocomplete="tel" name="phone" required="" type="tel">
+                </label>
+                <label class="field">
+                    <span>
+                        Email
+                    </span>
+                    <input autocomplete="email" name="email" required="" type="email">
+                </label>
+                <label class="field">
+                    <span>
+                        Дата заезда
+                    </span>
+                    <input name="checkin" required="" type="date">
+                </label>
+                <label class="field">
+                    <span>
+                        Дата выезда
+                    </span>
+                    <input name="checkout" required="" type="date">
+                </label>
+                <label class="field">
+                    <span>
+                        Тип номера
+                    </span>
+                    <select name="room">
+                        <option value="Стандарт">
+                            Стандарт
+                        </option>
+                        <option value="Люкс">
+                            Люкс
+                        </option>
+                        <option value="Семейный">
+                            Семейный
+                        </option>
+                    </select>
+                </label>
+                <button class="btn btn-full" type="submit">
+                    Отправить заявку
+                </button>
+            </form>
+        </dialog>
+        <script src="assets/js/main.min.js">
+        </script>
+    </body>
+</html>

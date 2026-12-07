@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta name="description" content="Контактные сведения Hotel Comfort, адрес отеля и форма обратной связи.">
+        <title>Hotel Comfort — Контакты</title>
+        <link href="assets/css/style.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container header-row">
+                <a class="logo" href="index.html">
+                    Hotel Comfort
+                </a>
+                <nav aria-label="Основная навигация" class="nav">
+                    <ul class="nav-list">
+                        <li>
+                            <a href="index.html">
+                                Главная
+                            </a>
+                        </li>
+                        <li>
+                            <a href="rooms.html">
+                                Номера
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.html">
+                                Услуги
+                            </a>
+                        </li>
+                        <li>
+                            <a aria-current="page" class="active" href="contacts.html">
+                                Контакты
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button class="btn" data-open-booking="" type="button">
+                    Забронировать
+                </button>
+            </div>
+        </header>
+        <main id="main-content">
+            <section class="inner-page">
+                <div class="container">
+                    <h1 class="page-title">
+                        Контакты
+                    </h1>
+                    <div class="grid grid-2">
+                        <div class="contact-card contact-info">
+                            <h2>
+                                Адрес отеля
+                            </h2>
+                            <p>
+                                г. Москва, ул. Центральная, 10
+                            </p>
+                            <p>
+                                <a href="tel:+79991234567">
+                                    +7 (999) 123-45-67
+                                </a>
+                            </p>
+                        </div>
+                        <div class="contact-card">
+                            <h2>
+                                Связаться с нами
+                            </h2>
+                            <form class="contact-form">
+                                <label class="field">
+                                    <span>
+                                        Ваше имя
+                                    </span>
+                                    <input autocomplete="name" name="name" required="" type="text">
+                                </label>
+                                <label class="field">
+                                    <span>
+                                        Email
+                                    </span>
+                                    <input autocomplete="email" name="email" required="" type="email">
+                                </label>
+                                <label class="field">
+                                    <span>
+                                        Телефон
+                                    </span>
+                                    <input autocomplete="tel" name="phone" type="tel">
+                                </label>
+                                <label class="field">
+                                    <span>
+                                        Сообщение
+                                    </span>
+                                    <textarea name="message" required="" rows="5"></textarea>
+                                </label>
+                                <button class="btn btn-full" type="submit">
+                                    Отправить сообщение
+                                </button>
+                                <p class="form-status" hidden="" role="status">
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <p class="container form-status" hidden="" id="booking-status" role="status">
+            </p>
+        </main>
+        <footer class="footer">
+            <div class="container footer-row">
+                <p>
+                    © 2026 Hotel Comfort. Все права защищены.
+                </p>
+                <p>
+                    г. Москва, ул. Центральная, 10 | +7 (999) 123-45-67
+                </p>
+            </div>
+        </footer>
+        <dialog aria-labelledby="booking-title" class="booking-dialog" id="booking-dialog">
+            <button aria-label="Закрыть" class="modal-close" data-close-booking="" type="button">
+                ×
+            </button>
+            <h2 id="booking-title">
+                Бронирование номера
+            </h2>
+            <p class="modal-text">
+                Выберите даты проживания и тип номера.
+            </p>
+            <form class="modal-form" id="booking-form">
+                <label class="field">
+                    <span>
+                        Имя
+                    </span>
+                    <input autocomplete="name" name="name" required="" type="text">
+                </label>
+                <label class="field">
+                    <span>
+                        Телефон
+                    </span>
+                    <input autocomplete="tel" name="phone" required="" type="tel">
+                </label>
+                <label class="field">
+                    <span>
+                        Email
+                    </span>
+                    <input autocomplete="email" name="email" required="" type="email">
+                </label>
+                <label class="field">
+                    <span>
+                        Дата заезда
+                    </span>
+                    <input name="checkin" required="" type="date">
+                </label>
+                <label class="field">
+                    <span>
+                        Дата выезда
+                    </span>
+                    <input name="checkout" required="" type="date">
+                </label>
+                <label class="field">
+                    <span>
+                        Тип номера
+                    </span>
+                    <select name="room">
+                        <option value="Стандарт">
+                            Стандарт
+                        </option>
+                        <option value="Люкс">
+                            Люкс
+                        </option>
+                        <option value="Семейный">
+                            Семейный
+                        </option>
+                    </select>
+                </label>
+                <button class="btn btn-full" type="submit">
+                    Отправить заявку
+                </button>
+            </form>
+        </dialog>
+        <script src="assets/js/main.min.js">
+        </script>
+    </body>
+</html>
